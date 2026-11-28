@@ -1,0 +1,9 @@
+prediction,n_patches,fraction
+Adipose,0,0.0
+debris,2140,0.6755050505050505
+lymphocytes,533,0.1682449494949495
+mucus,274,0.08648989898989899
+smooth muscle,38,0.011994949494949494
+normal colon mucosa,5,0.0015782828282828283
+cancer-associated stroma,128,0.04040404040404041
+colorectal adenocarcinoma epithelium,50,0.015782828282828284
